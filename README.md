@@ -1,17 +1,24 @@
 # Jafar Mahmoud
 
-I build AI applications and automation workflows. My master's research at Central China Normal University combined natural language processing and computer vision to evaluate student presentation slides. I'm interested in multimodal systems, tool-using agents and how to evaluate them on real tasks.
+**Applied AI developer · Multimodal evaluation and workflow automation**
 
-[Research portfolio](https://ijafarx.github.io/research-portfolio/) · [ORCID](https://orcid.org/0009-0001-7609-0343)
+I build AI applications and the workflows around them, from preparing evidence for a model to showing a result a person can check. I completed an M.Eng. in Computer Science and Technology at Central China Normal University, where I studied how text and visual layout can be combined to assess student presentation slides.
 
-## Selected work
+[Portfolio website](https://ijafarx.github.io/research-portfolio/) · [Engineering case studies](https://github.com/iJAFARx/research-portfolio/tree/main/projects) · [ORCID](https://orcid.org/0009-0001-7609-0343)
 
-| Project | What I worked on |
+## Try the work
+
+| Project | What you can inspect |
 | --- | --- |
-| [Multimodal slide assessment](https://github.com/iJAFARx/research-portfolio#multimodal-assessment-of-presentation-slides) | Compared token–patch cross-attention with linear fusion on 623 annotated slides, with splits grouped by presentation. |
-| [SlideAI](https://github.com/iJAFARx/research-portfolio#slideai-and-presentation-feedback) | Built a Flask prototype for slide-level feedback and report export using Sentence-BERT and YOLOv11. |
-| [PixiPet AI](https://github.com/iJAFARx/research-portfolio/blob/main/projects/README.md#pixipet-ai) | Contributed to the roadmap and integration of a template-based image and video tool. |
-| [WhatsApp reply workflows](https://github.com/iJAFARx/research-portfolio/blob/main/projects/README.md#whatsapp-reply-workflows) | Helped build an internal workflow for drafting replies from conversation context and reviewing them before sending. |
-| [Web and catalog projects](https://github.com/iJAFARx/research-portfolio/blob/main/projects/README.md#motorcycle-storefront) | Developed catalog, product and enquiry workflows for motorcycle and architectural materials sites. |
+| **Grouped Evaluation Lab** | [Run the Python example](https://github.com/iJAFARx/grouped-evaluation-lab) to compare model predictions with presentation-level leakage checks and a paired bootstrap. Includes synthetic data and tests. |
+| **Reply review workflow** | [Try the demo](https://ijafarx.github.io/research-portfolio/projects/reply-review-demo.html) to check a reply against records, edit it, and mark it reviewed. The [case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#whatsapp-reply-workflows) describes my work on the internal workflow that inspired it. |
+| **HIZETE catalog** | [Browse the catalog](https://hizetegroup.com/materials/) or read the [case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#hizete-product-catalog) on WordPress catalog search, collections, and enquiries. |
+| **PixiPet AI** | [Read the case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#pixipet-ai) for my internship work on product definition, template-based media generation, and React and API integration with the team. |
 
-I also authored an [IEEE conference paper on literature discovery and knowledge mapping](https://doi.org/10.1109/IEIR67391.2025.11491242).
+## Research
+
+- **Multimodal slide assessment.** I compared DeBERTa-v3-large and ViT-L/16 token–patch cross-attention with linear fusion on 623 slides from 50 presentations. I kept each presentation in a single split and evaluated on a separate external set. [Methods and results](https://ijafarx.github.io/research-portfolio/#thesis)
+- **SlideAI.** I built a Flask prototype using Sentence-BERT and YOLOv11 for slide feedback and report export. The [browser demo](https://ijafarx.github.io/research-portfolio/slide-feedback-demo.html) illustrates feedback on fictional slides using three explicit checks.
+- **Literature discovery and knowledge mapping.** I authored an IEEE conference paper on organizing research literature. [Publication record](https://doi.org/10.1109/IEIR67391.2025.11491242)
+
+I work with Python, PyTorch, Hugging Face Transformers, React, FastAPI, Flask, and SQL. I’m interested in applied AI engineering and research on multimodal evaluation, tool-using agents, and human review.
