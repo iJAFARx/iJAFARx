@@ -9,7 +9,7 @@ I build AI applications and automation workflows. My master's research at Centra
 | Project | What I worked on |
 | --- | --- |
 | [Multimodal slide assessment](https://github.com/iJAFARx/research-portfolio#multimodal-assessment-of-presentation-slides) | Compared token–patch cross-attention with linear fusion on 623 annotated slides, with splits grouped by presentation. |
-| [Presentation evaluation app](https://github.com/iJAFARx/AI-evaluation-System-for-presentations-slides) | Next.js prototype for inspecting slide feedback and reports. |
+| [SlideAI](https://github.com/iJAFARx/research-portfolio#slideai-and-presentation-feedback) | Built a Flask prototype for slide-level feedback and report export using Sentence-BERT and YOLOv11. |
 | [PixiPet AI](https://github.com/iJAFARx/research-portfolio/blob/main/projects/README.md#pixipet-ai) | Contributed to the roadmap and integration of a template-based image and video tool. |
 | [WhatsApp reply workflows](https://github.com/iJAFARx/research-portfolio/blob/main/projects/README.md#whatsapp-reply-workflows) | Helped build an internal workflow for drafting replies from conversation context and reviewing them before sending. |
 | [Web and catalog projects](https://github.com/iJAFARx/research-portfolio/blob/main/projects/README.md#motorcycle-storefront) | Developed catalog, product and enquiry workflows for motorcycle and architectural materials sites. |
