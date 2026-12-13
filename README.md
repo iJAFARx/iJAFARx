@@ -13,6 +13,7 @@ I build AI applications and the workflows around them, from preparing evidence f
 | **Grouped Evaluation Lab** | [Run the Python example](https://github.com/iJAFARx/grouped-evaluation-lab) to compare model predictions with presentation-level leakage checks and a paired bootstrap. Includes synthetic data and tests. |
 | **Reply review workflow** | [Try the demo](https://ijafarx.github.io/research-portfolio/projects/reply-review-demo.html) to check a reply against records, edit it, and mark it reviewed. The [case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#whatsapp-reply-workflows) describes my work on the internal workflow that inspired it. |
 | **HIZETE catalog** | [Browse the catalog](https://hizetegroup.com/materials/) or read the [case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#hizete-product-catalog) on WordPress catalog search, collections, and enquiries. |
+| **Cascade Motors** | [Explore the storefront](https://cascade-bike.store/) or read the [case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#motorcycle-storefront) on the WooCommerce catalog, product pages, and quotation flow. |
 | **PixiPet AI** | [Read the case study](https://github.com/iJAFARx/research-portfolio/tree/main/projects#pixipet-ai) for my internship work on product definition, template-based media generation, and React and API integration with the team. |
 
 ## Research
