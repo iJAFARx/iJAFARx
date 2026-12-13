@@ -1,4 +1,4 @@
-# Jafar Mahmoud
+# Jafar
 
 **Applied AI developer · Multimodal evaluation and workflow automation**
 
